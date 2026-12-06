@@ -1,5 +1,7 @@
 # Multi-Branch Enterprise Network
 
+<img src="koi/koi.gif" width="100%" alt="Animated Koi Fish" />
+
 ## Project Overview
 
 This project demonstrates the design, implementation, and security evaluation of a multi-branch enterprise network using Cisco Packet Tracer. The network consists of a corporate headquarters and two branch offices interconnected through Wide Area Network (WAN) links.
