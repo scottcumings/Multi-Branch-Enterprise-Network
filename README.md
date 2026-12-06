@@ -1,6 +1,6 @@
 # Multi-Branch Enterprise Network
 
-<img src="koi/koi.gif" width="100%" height="200" alt="Animated Koi Fish" />
+<img src="koi/koi.gif" width="100%" alt="Animated Koi Fish" />
 
 ## Project Overview
 
