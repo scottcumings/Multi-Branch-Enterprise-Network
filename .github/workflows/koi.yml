@@ -50,7 +50,7 @@ jobs:
           ./git-koi-source/target/release/git-koi render \
             "$RUNNER_TEMP/koi-snapshot.json" \
             --output-dir koi \
-            --body asagi \
+            --body white \
             --size 768x256 \
             --scale 2
 
