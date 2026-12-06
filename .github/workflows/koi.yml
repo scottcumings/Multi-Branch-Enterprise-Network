@@ -25,8 +25,8 @@ jobs:
         with:
           login: scottcumings
           body: white
-          size: 768x256
-          scale: 1
+          size: "1024x256"
+          scale: "1"
           output-dir: koi
 
       - name: Save animated koi
