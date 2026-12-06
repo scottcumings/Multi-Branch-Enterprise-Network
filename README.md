@@ -6,6 +6,7 @@
 ![AES-256](https://img.shields.io/badge/Encryption-AES--256-2563EB?style=for-the-badge)
 ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-15.1-475569?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Implementation-Complete-22C55E?style=for-the-badge)
+[![Download Simulation](https://img.shields.io/badge/Download-Simulation-2EA44F?style=for-the-badge&logo=github)](../../releases/latest/download/Multi_Branch_Enterprise.pkt)
 
 <img src="koi/koi.gif" width="100%" alt="Animated Koi Fish" />
 
