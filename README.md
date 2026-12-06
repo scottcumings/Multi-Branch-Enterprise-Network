@@ -1,6 +1,17 @@
 # Multi-Branch Enterprise Network
 
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![OSPF](https://img.shields.io/badge/Routing-OSPF-00897B?style=for-the-badge)
+![IPsec](https://img.shields.io/badge/VPN-IPsec-7C3AED?style=for-the-badge)
+![AES-256](https://img.shields.io/badge/Encryption-AES--256-2563EB?style=for-the-badge)
+![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-15.1-475569?style=for-the-badge)
+![Status](https://img.shields.io/badge/Implementation-Complete-22C55E?style=for-the-badge)
+
 <img src="koi/koi.gif" width="100%" alt="Animated Koi Fish" />
+
+<p align="center">
+  <sub>Animated koi powered by <a href="https://github.com/yalongwastaken/git-koi">Git Koi</a> by yalongwastaken, with custom pigmentation, growth and swimming behaviour.</sub>
+</p>
 
 ## Project Overview
 
